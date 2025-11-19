@@ -1,0 +1,17 @@
+.hover-btn{
+    background: #3498bd;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 2);
+}
+.hover-btn:hover{
+    background: #2980b9;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 3);
+
+
+}
